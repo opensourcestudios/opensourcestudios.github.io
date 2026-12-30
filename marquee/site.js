@@ -1,7 +1,7 @@
 // Everything on this page runs in your browser. No cookies, no analytics, no outside scripts.
 import { FILMS } from './data.js'; import { GAMES, Cabinet } from './games.js';
 // Fill in a link to make it appear. An empty one stays hidden.
-const LINKS = { kofi: 'https://ko-fi.com/opensourcestudios', repo: '', instagram: 'https://www.instagram.com/opensrcstudios/', x: 'https://x.com/opensrcstudios' };
+const LINKS = { kofi: 'https://ko-fi.com/opensourcestudios', repo: 'https://github.com/opensourcestudios/marquee', instagram: 'https://www.instagram.com/opensrcstudios/', x: 'https://x.com/opensrcstudios' };
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)], E = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const ICON = { play: '<svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg>', pause: '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>', x: '<svg viewBox="0 0 24 24"><path d="M5 6.4 6.4 5 12 10.600 17.600 5 19 6.400 13.400 12 19 17.600 17.600 19 12 13.400 6.400 19 5 17.600 10.600 12z"/></svg>' };
 const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('in'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('in'), 2600); };
