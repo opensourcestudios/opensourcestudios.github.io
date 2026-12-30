@@ -9,7 +9,7 @@ const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('
 // ---- links
 for (const a of $$('[data-kofi]')) { a.href = LINKS.kofi; a.rel = 'noopener'; }
 for (const a of $$('[data-repo]')) { if (LINKS.repo) a.href = LINKS.repo; else if (a.closest('#get')) a.hidden = true; }
-$('#getNote').textContent = LINKS.repo ? 'About five minutes, most of it spent choosing folders.' : 'The download opens here soon. This is all it takes.';
+$('#getNote').textContent = LINKS.repo ? 'About five minutes, most of it spent choosing folders.' : 'The code and download open here soon. This is all it will take.';
 { const l = [['instagram', 'Instagram'], ['x', 'X']].filter(([k]) => LINKS[k]); if (l.length) { $('#social').hidden = false; $('#social').innerHTML = 'Follow along on ' + l.map(([k, n]) => `<a href="${LINKS[k]}" rel="noopener">${n}</a>`).join(' and ') + '.'; } }
 $('#share').onclick = async () => { const d = { title: 'Marquee', text: 'A video store you can walk around, stocked with your own films.', url: location.origin + location.pathname }; try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); toast('Link copied'); } } catch {} };
 addEventListener('scroll', () => $('#top').classList.toggle('solid', scrollY > 60), { passive: true });
