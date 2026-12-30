@@ -1,5 +1,5 @@
 // Links in one place. An empty one stays hidden.
-const LINKS = { kofi: 'https://ko-fi.com/opensourcestudios', instagram: '', x: '' };
+const LINKS = { kofi: 'https://ko-fi.com/opensourcestudios', instagram: 'https://www.instagram.com/opensrcstudios/', x: 'https://x.com/opensrcstudios' };
 const CAST = [
   ['key', 'Vincent', 'Has the key, and a few questions about Tommy.'],
   ['chain', 'Freddy', 'Thinks he is in love. Also thinks nobody checks for a second needle.'],
