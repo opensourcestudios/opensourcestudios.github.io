@@ -10,9 +10,12 @@
 <main id="main" tabindex="-1">
 
 <section class="hero" aria-label="Welcome">
-<video data-loop muted loop playsinline preload="metadata" poster="film/hero.jpg" src="film/hero.mp4" aria-hidden="true"></video>
+<video class="on" muted playsinline preload="auto" poster="film/hero.jpg" src="film/hero.mp4" aria-hidden="true"></video>
+<video muted playsinline preload="none" poster="film/store.jpg" src="film/store.mp4" aria-hidden="true"></video>
 <h1>Open Source Studios</h1>
+<div class="bill" role="group" aria-label="Now showing in the banner"><button data-reel="0" aria-pressed="true">Dirty Dozen</button><button data-reel="1" aria-pressed="false">Marquee</button><button id="hold" aria-label="Pause the banner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button></div>
 <button class="blob" data-play="0"><span>Watch<br>a scene</span></button>
+<a class="blob" href="marquee/" hidden><span>Step<br>inside</span></a>
 </section>
 
 <section class="say"><p>One person making films, games and small strange worlds.</p></section>
